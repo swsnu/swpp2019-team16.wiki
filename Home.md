@@ -307,4 +307,4 @@ Acceptance test
     - Additional incentive (text)
     - Go back to home (button)
 
-![](https://drive.google.com/file/d/13BzlUleCBc9uHVCDgTg0jXv7TXPr985y/view?usp=sharing)
+![image](https://drive.google.com/file/d/13BzlUleCBc9uHVCDgTg0jXv7TXPr985y/view?usp=sharing)
