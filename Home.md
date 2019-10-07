@@ -307,6 +307,4 @@ Acceptance test
     - Additional incentive (text)
     - Go back to home (button)
 
-[](https://www.notion.so/08a70b5365744b3f9e440cf1d4a05aaf#93d60723f1474d3bbf598d0c0558a4ec)
-
-[](https://www.notion.so/08a70b5365744b3f9e440cf1d4a05aaf#fbe31d5eae9246d1aa694b2014faaa81)
+https://drive.google.com/file/d/13BzlUleCBc9uHVCDgTg0jXv7TXPr985y/view?usp=sharing
